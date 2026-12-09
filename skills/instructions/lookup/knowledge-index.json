@@ -50,6 +50,10 @@
     {
       "name": "grand-slam-offer",
       "path": "../grand-slam-offer/SKILL.md"
+    },
+    {
+      "name": "find-expert-smallest-audience",
+      "path": "../find-expert-smallest-audience/SKILL.md"
     }
   ],
   "task_references": [

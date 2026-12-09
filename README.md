@@ -66,6 +66,7 @@
 | تشخيص التحويل والمبيعات | [diagnose-expert-funnel-growth](skills/diagnose-expert-funnel-growth/SKILL.md) |
 | جذب العملاء المناسبين | [attract-expert-dream-customers](skills/attract-expert-dream-customers/SKILL.md) |
 | العرض المتكامل وعدسات القيمة | [grand-slam-offer](skills/grand-slam-offer/SKILL.md) |
+| أصغر جمهور مناسب والتغيير الذي يصنعه المشروع | [find-expert-smallest-audience](skills/find-expert-smallest-audience/SKILL.md) |
 
 ## أمثلة للبدء
 
