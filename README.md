@@ -49,7 +49,7 @@
 | برومبت تصميم الصفحة | [expert-page-prompt](skills/expert-page-prompt/SKILL.md) |
 | نص الإعلان | [expert-ad-copy](skills/expert-ad-copy/SKILL.md) |
 | رسائل المتابعة | [expert-followup](skills/expert-followup/SKILL.md) |
-| سكريبتات الريلز | [expert-reels](skills/expert-reels/SKILL.md) |
+| سكريبتات الريلز | [reels-script](skills/reels-script/SKILL.md) |
 | ميمز تعليمية | [expert-meme-reels](skills/expert-meme-reels/SKILL.md) |
 | التيليبرومبتر | [expert-teleprompter](skills/expert-teleprompter/SKILL.md) |
 | الكاروسيل | [expert-carousel](skills/expert-carousel/SKILL.md) |
