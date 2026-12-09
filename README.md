@@ -66,6 +66,7 @@
 | تشخيص التحويل والمبيعات | [diagnose-expert-funnel-growth](skills/diagnose-expert-funnel-growth/SKILL.md) |
 | جذب العملاء المناسبين | [attract-expert-dream-customers](skills/attract-expert-dream-customers/SKILL.md) |
 | العرض المتكامل وعدسات القيمة | [grand-slam-offer](skills/grand-slam-offer/SKILL.md) |
+| محادثات البيع على واتساب والردود على الاعتراضات | [close-expert-sales-chats](skills/close-expert-sales-chats/SKILL.md) |
 
 ## أمثلة للبدء
 
