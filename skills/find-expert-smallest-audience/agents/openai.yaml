@@ -1,0 +1,4 @@
+interface:
+  display_name: "أصغر جمهور مناسب"
+  short_description: "حدّد التغيير والجمهور الأصغر لمشروعك"
+  default_prompt: "استخدم $find-expert-smallest-audience لمساعدتي في مشروعي."

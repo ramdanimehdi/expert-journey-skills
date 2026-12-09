@@ -1,0 +1,4 @@
+interface:
+  display_name: "فانل العملاء المحتملين"
+  short_description: "هدية تسجيل وفانل لجمع قائمة للمدربين"
+  default_prompt: "استخدم $build-expert-lead-funnels لمساعدتي في مشروعي."

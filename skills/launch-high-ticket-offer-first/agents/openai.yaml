@@ -1,0 +1,4 @@
+interface:
+  display_name: "العرض العالي أولًا"
+  short_description: "أول عملاء مدفوعين بعرض عالي القيمة"
+  default_prompt: "استخدم $launch-high-ticket-offer-first لمساعدتي في مشروعي."
