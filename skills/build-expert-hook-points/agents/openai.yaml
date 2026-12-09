@@ -1,0 +1,4 @@
+interface:
+  display_name: "نقاط الجذب والهوكات"
+  short_description: "ولّد وقيّم هوكات الإعلانات والكاروسيل والورشة"
+  default_prompt: "استخدم $build-expert-hook-points لمساعدتي في مشروعي."

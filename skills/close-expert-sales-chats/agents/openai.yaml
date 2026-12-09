@@ -1,0 +1,4 @@
+interface:
+  display_name: "محادثات البيع على واتساب"
+  short_description: "ردود على السعر والتردد وإغلاق المحادثة"
+  default_prompt: "استخدم $close-expert-sales-chats لمساعدتي في مشروعي."
