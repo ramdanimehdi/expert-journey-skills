@@ -2,7 +2,7 @@
 
 ![رحلة الخبير](assets/gpt-icon.png)
 
-مجموعة من 27 مهارة أعدّها **مهدي رمضاني (Mehdi Ramdani)**، مؤسس Cash From Skill، للمدربين والخبراء والمستشارين. ترافق المدرب من تشخيص المشروع وبناء عرضه إلى تخطيط البيع وكتابة الويبينار والمحتوى وتجهيز المواد التدريبية، ثم قياس التحويل وتصميم الاستمرارية عند ملاءمتها.
+مجموعة من 32 مهارة أعدّها **مهدي رمضاني (Mehdi Ramdani)**، مؤسس Cash From Skill، للمدربين والخبراء والمستشارين. ترافق المدرب من تشخيص المشروع وبناء عرضه إلى تخطيط البيع وكتابة الويبينار والمحتوى وتجهيز المواد التدريبية، ثم قياس التحويل وتصميم الاستمرارية عند ملاءمتها.
 
 الحزمة متاحة للاستخدام دون رسم إضافي من الناشر، ولا تحتاج API key أو خادم MCP أو قاعدة بيانات أو اشتراك في خدمة خارجية. حساب أداة الذكاء الاصطناعي وميزاته وحدوده تبقى وفق شروط مزوّدها. لا تُرسل الحزمة أعمالك إلى مهدي أو إلى هذا المستودع.
 
@@ -38,7 +38,7 @@
 4. ابدأ بطلب: «استخدم مهارة instructions من رحلة الخبير لمساعدتي في مشروع تدريبي». ثم اذكر المطلوب ومعلوماتك المتاحة.
 5. إذا لم تظهر المهارات، أعد تشغيل جلسة Codex.
 
-يمكن أيضًا أن تطلب من `$skill-installer` تثبيت مجلدات المهارات الـ27 من رابط هذا المستودع معًا. اترك له فحص الروابط والتعارضات قبل التثبيت.
+يمكن أيضًا أن تطلب من `$skill-installer` تثبيت مجلدات المهارات الـ32 من رابط هذا المستودع معًا. اترك له فحص الروابط والتعارضات قبل التثبيت.
 
 لـChatGPT على سطح المكتب: افتح Skills واستخدم خيارات الإنشاء أو الاستيراد التي تعرضها نسختك. لا نفترض وجود زر استيراد واحد في جميع الحسابات. إذا تعذر الاستيراد، استخدم طريقة المحادثة اليدوية أدناه.
 
@@ -118,6 +118,6 @@
 
 ## English
 
-Expert Journey is a collection of 27 Arabic-first skills prepared by Mehdi Ramdani for trainers, experts, and consultants. It includes business planning, offers, funnels, marketing drafts, social content, and training-material design workflows. No MCP server, API key, or publisher subscription is required. Use the complete sibling skill set to preserve relative references. Standalone skill installation depends on the client; a GitHub link does not install a plugin in ordinary web chat. A manual chat starter is included. Publisher-authored references remain subject to their original rights; no blanket open-source license is granted.
+Expert Journey is a collection of 32 Arabic-first skills prepared by Mehdi Ramdani for trainers, experts, and consultants. It includes business planning, offers, funnels, marketing drafts, social content, and training-material design workflows. No MCP server, API key, or publisher subscription is required. Use the complete sibling skill set to preserve relative references. Standalone skill installation depends on the client; a GitHub link does not install a plugin in ordinary web chat. A manual chat starter is included. Publisher-authored references remain subject to their original rights; no blanket open-source license is granted.
 
 Official setup reference: [Build skills](https://learn.chatgpt.com/docs/build-skills).
