@@ -29,7 +29,7 @@ description: "Use whenever Expert Journey is invoked to help trainers, experts, 
 | برومبت لتصميم صفحة بأداة بناء مواقع | [برومبت الصفحة](../expert-page-prompt/SKILL.md) |
 | نص إعلان وبريف Creative | [الإعلانات](../expert-ad-copy/SKILL.md) |
 | إيميلات أو واتساب أو تذكيرات ومتابعة | [المتابعة](../expert-followup/SKILL.md) |
-| ريلز أو أفكار فيديو قصير | [الريلز](../expert-reels/SKILL.md) |
+| ريلز أو أفكار فيديو قصير | [الريلز](../reels-script/SKILL.md) |
 | ميمز تعليمية أو مشهد كوميدي | [الميمز](../expert-meme-reels/SKILL.md) |
 | نص للقراءة أمام الكاميرا | [التيليبرومبتر](../expert-teleprompter/SKILL.md) |
 | كاروسيل متعدد الشرائح | [الكاروسيل](../expert-carousel/SKILL.md) |
