@@ -50,6 +50,10 @@
     {
       "name": "grand-slam-offer",
       "path": "../grand-slam-offer/SKILL.md"
+    },
+    {
+      "name": "launch-high-ticket-offer-first",
+      "path": "../launch-high-ticket-offer-first/SKILL.md"
     }
   ],
   "task_references": [

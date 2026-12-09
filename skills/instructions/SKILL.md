@@ -71,6 +71,7 @@ description: "Use whenever Expert Journey is invoked to help trainers, experts, 
 | تحسين نية مشاهدة VSL وصفحته والتسجيل والمتابعة السلوكية | [فانل الفيديو البيعي](../optimize-expert-vsl-funnel/SKILL.md) |
 | أين التسرب؟ نموذج 100 زائر وحسابات التحويل والهامش واختبار واحد | [تشخيص النمو](../diagnose-expert-funnel-growth/SKILL.md) |
 | Traffic Secrets وDream 100 والوصول والشراكات وFunnel Hub | [جذب العملاء المناسبين](../attract-expert-dream-customers/SKILL.md) |
+| أول عملاء مدفوعين بعرض عالٍ دون قائمة كبيرة، والجمهور الأقرب للشراء، والعرض القوي والفانل الأدنى | [إطلاق العرض العالي أولًا](../launch-high-ticket-offer-first/SKILL.md) |
 
 ## الانتقال بين المهارات
 
