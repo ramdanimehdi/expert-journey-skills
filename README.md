@@ -84,6 +84,8 @@
 | تشخيص التحويل والمبيعات | [diagnose-expert-funnel-growth](skills/diagnose-expert-funnel-growth/SKILL.md) |
 | جذب العملاء المناسبين | [attract-expert-dream-customers](skills/attract-expert-dream-customers/SKILL.md) |
 | العرض المتكامل وعدسات القيمة | [grand-slam-offer](skills/grand-slam-offer/SKILL.md) |
+| هدية التسجيل وفانل العملاء المحتملين | [build-expert-lead-funnels](skills/build-expert-lead-funnels/SKILL.md) |
+| الهوكات ونقاط الجذب | [build-expert-hook-points](skills/build-expert-hook-points/SKILL.md) |
 | إطلاق العرض العالي أولًا | [launch-high-ticket-offer-first](skills/launch-high-ticket-offer-first/SKILL.md) |
 
 ## أمثلة للبدء
