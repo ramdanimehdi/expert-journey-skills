@@ -62,6 +62,7 @@ description: "Use whenever Expert Journey is invoked to help trainers, experts, 
 | الطلب التفصيلي | المهارة |
 | --- | --- |
 | Grand Slam Offer ومعادلة القيمة وتفصيل المكونات وتقليل العوائق | [العرض المتكامل](../grand-slam-offer/SKILL.md) |
+| لمن هذا المشروع؟ التغيير المطلوب، أصغر جمهور، المكانة والانتماء، السعر كإشارة، أصل الإذن | [أصغر جمهور مناسب](../find-expert-smallest-audience/SKILL.md) |
 | هدية تسجيل قائمة على الألم، صنع منتج معرفي بسرعة، فانل تسجيل قائمة واسترداد تكلفة الاكتساب | [فانل العملاء المحتملين](../build-expert-lead-funnels/SKILL.md) |
 | توليد هوكات وتقييمها واختيار الأقوى وتشخيص هوك ضعيف | [نقاط الجذب](../build-expert-hook-points/SKILL.md) |
 | Copywriting Secrets والهوك والفوائد والحجة البيعية | [الكتابة التسويقية](../write-expert-sales-copy/SKILL.md) |
