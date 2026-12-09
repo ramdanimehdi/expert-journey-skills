@@ -8,6 +8,7 @@
     "com.openai": {
       "interface": {
         "capabilities": [
+          "Collect a project card on first use and route work between skills",
           "Diagnose expertise projects and funnel conversion",
           "Develop offers and value ladders",
           "Plan funnel recipes and page specifications",
@@ -20,6 +21,7 @@
         "category": "Business & Operations",
         "composerIcon": "./assets/gpt-icon.png",
         "defaultPrompt": [
+          "ابدأ باستبانة مشروعي ثم اقترح لي الخطوة الأولى",
           "1️⃣ أريد تحويل خبرتي إلى مشروع رقمي مربح",
           "2️⃣ ساعدني في تصميم سلم قيمة مناسب لخبرتي وسوقي",
           "3️⃣ ما هو أفضل نظام بيع (Funnel) لمنتجي؟"
@@ -40,7 +42,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Added ten complete specialist methodologies to the existing seventeen skills; integrated the full Arabic presentation design reference and the publisher-authored practical webinar workbook. Updated task routing, user guides and manifest parity. Preserved existing workflows and original references. Qualified unsupported guarantees, illustrative values and scarcity in the offer workflow. No new integrations, server or external storage.",
+        "release_notes": "Added a first-use project questionnaire (project card kept in the conversation or an optional local file, no external requests) and a skill hand-off map with entry conditions; merged the two reels skills into one reels-script. No new integrations, server or external storage.",
         "translations": {
           "ar": {
             "subtitle": "خطّط مشروعك التدريبي وسوّقه",
@@ -51,5 +53,5 @@
     }
   },
   "name": "gpt-beaba69e0ae5397d2e234c7bb5b12840",
-  "version": "0.8.0"
+  "version": "0.9.0"
 }
