@@ -51,6 +51,7 @@ description: "Use whenever Expert Journey is invoked to help trainers, experts, 
 | تحسين نية مشاهدة VSL وصفحته والتسجيل والمتابعة السلوكية | [فانل الفيديو البيعي](../optimize-expert-vsl-funnel/SKILL.md) |
 | أين التسرب؟ نموذج 100 زائر وحسابات التحويل والهامش واختبار واحد | [تشخيص النمو](../diagnose-expert-funnel-growth/SKILL.md) |
 | Traffic Secrets وDream 100 والوصول والشراكات وFunnel Hub | [جذب العملاء المناسبين](../attract-expert-dream-customers/SKILL.md) |
+| أول عملاء مدفوعين بعرض عالٍ دون قائمة كبيرة، والجمهور الأقرب للشراء، والعرض القوي والفانل الأدنى | [إطلاق العرض العالي أولًا](../launch-high-ticket-offer-first/SKILL.md) |
 
 اختر المهارة التطبيقية للمخرج المحدد، واقرأ المنهج المتخصص عندما يحتاج القرار أو يطلبه المستخدم. لا تكدس إجابات من أطر متداخلة: للعرض العام استخدم expert-offer، ولعدسات القيمة استخدم grand-slam-offer؛ لاختيار الفانل استخدم expert-funnel-selection، ولتخطيطه استخدم plan-expert-sales-funnels، ولمواصفات الصفحات استخدم assemble-expert-funnel-recipes. لرسالة الخبير وقصته استخدم build-expert-message-webinar؛ لسكريبت وتوقيت ويبينار كامل استخدم craft-perfect-webinar؛ ولتصميم مادته استخدم expert-training-materials. تحسين VSL هنا يخص ما حول الفيديو؛ كتابة الفيديو نفسه تستند إلى مهارة الكتابة والتنسيق المناسبة. عند تداخل منهجين، استخدم واحدًا قائدًا والآخر للجزء الناقص فقط، واشرح التعارض المؤثر بدل تغيير قرار معتمد بصمت.
 
