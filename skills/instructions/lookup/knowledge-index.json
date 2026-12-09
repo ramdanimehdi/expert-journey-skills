@@ -58,6 +58,10 @@
     {
       "name": "build-expert-hook-points",
       "path": "../build-expert-hook-points/SKILL.md"
+    },
+    {
+      "name": "launch-high-ticket-offer-first",
+      "path": "../launch-high-ticket-offer-first/SKILL.md"
     }
   ],
   "task_references": [

@@ -1,4 +1,4 @@
 interface:
   display_name: "كتابة الريلز"
   short_description: "أدوات عملية للمدربين والخبراء والمستشارين"
-  default_prompt: "استخدم $expert-reels لمساعدتي في كتابة الريلز."
+  default_prompt: "استخدم $reels-script لمساعدتي في كتابة الريلز."

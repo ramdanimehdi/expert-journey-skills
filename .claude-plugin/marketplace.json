@@ -1,0 +1,11 @@
+{
+  "name": "expert-journey",
+  "owner": { "name": "مهدي رمضاني" },
+  "plugins": [
+    {
+      "name": "expert-journey",
+      "source": "./",
+      "description": "رحلة الخبير: مهارات لتخطيط مشروع المدرب أو الخبير وتسويقه وكتابة محتواه."
+    }
+  ]
+}
