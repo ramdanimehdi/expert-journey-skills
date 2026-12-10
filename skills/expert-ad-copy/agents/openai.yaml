@@ -1,4 +1,4 @@
 interface:
-  display_name: "نص الإعلان وبريف الصورة"
-  short_description: "أدوات عملية للمدربين والخبراء والمستشارين"
-  default_prompt: "استخدم $expert-ad-copy لمساعدتي في نص الإعلان وبريف الصورة."
+  display_name: "استراتيجية وبناء وتصميم إعلانات ميتا"
+  short_description: "بناء الحملات وتنويع الإبداع وتحليل الأداء وفق Andromeda"
+  default_prompt: "استخدم $expert-ad-copy لبناء حملة ميتا متكاملة تناسب عرضي وفانل مشروعي."

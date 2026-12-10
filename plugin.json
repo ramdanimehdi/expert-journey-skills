@@ -16,7 +16,8 @@
           "Design continuity and member activation plans",
           "Plan customer acquisition and follow-up",
           "Draft marketing and social content",
-          "Prepare Arabic training materials and worksheets"
+          "Prepare Arabic training materials and worksheets",
+          "Plan Meta Ads campaign structures, diversified creatives and performance measurement"
         ],
         "category": "Business & Operations",
         "composerIcon": "./assets/gpt-icon.png",
@@ -29,7 +30,7 @@
         "developerName": "مهدي رمضاني",
         "displayName": "رحلة الخبير",
         "logo": "./assets/gpt-icon.png",
-        "longDescription": "Expert Journey is an Arabic-first business-planning, marketing and training-material workflow collection for independent trainers, experts and consultants, prepared by Mehdi Ramdani. Its 32 skills cover project diagnosis, expertise offers and value ladders, sales-funnel strategy and page specifications, positioning and true stories, webinar scripts and slides, continuity and member activation, VSL-funnel improvement, customer research and acquisition, conversion measurement, marketing copy and follow-up, social content and Arabic training materials. Includes a complete publisher-authored practical webinar workbook and detailed Arabic presentation guidance. Uses the user's facts, voice and identity. Produces plans, drafts and design prompts; it does not provide an MCP server or operate ad accounts, send messages, process payments or publish websites. Actual image and file production depends on independent tools available in the user's environment. No outcome or publication approval is guaranteed.",
+        "longDescription": "Expert Journey is an Arabic-first business-planning, marketing and training-material workflow collection for independent trainers, experts and consultants, prepared by Mehdi Ramdani. Its 32 skills cover project diagnosis, expertise offers and value ladders, sales-funnel strategy and page specifications, positioning and true stories, webinar scripts and slides, continuity and member activation, VSL-funnel improvement, customer research and acquisition, conversion measurement, Meta Ads campaign planning and creative diversification, marketing copy and follow-up, social content and Arabic training materials. Includes a complete publisher-authored practical webinar workbook and detailed Arabic presentation guidance. Uses the user's facts, voice and identity. Produces plans, drafts and design prompts; it does not provide an MCP server or operate ad accounts, send messages, process payments or publish websites. Actual image and file production depends on independent tools available in the user's environment. No outcome or publication approval is guaranteed.",
         "shortDescription": "Plan a training business",
         "websiteURL": "https://cashfromskill.online/expert-journey/index.html",
         "supportURL": "https://cashfromskill.online/expert-journey/support.html",
@@ -42,16 +43,16 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Added a first-use project questionnaire (project card kept in the conversation or an optional local file, no external requests) and a skill hand-off map with entry conditions; merged the two reels skills into one reels-script. No new integrations, server or external storage.",
+        "release_notes": "Expanded the existing ad-copy skill into a general Meta Ads campaign planning, creative diversification and performance measurement playbook. No private project data or new integrations.",
         "translations": {
           "ar": {
             "subtitle": "خطّط مشروعك التدريبي وسوّقه",
-            "description": "رحلة الخبير حزمة من 32 مهارة أعدّها مهدي رمضاني للمدربين والخبراء والمستشارين. تغطي تشخيص المشروع، وبناء العرض وسلم القيمة، وتخطيط الفانل ووصفات صفحاته، ورسالة الخبير وقصته، وكتابة الويبينار وشرائحه، والعضوية والتفعيل والتجديد، وتحسين فانل الفيديو البيعي، وجذب العملاء والشراكات، وتشخيص التحويل والمبيعات. تشمل كتابة الصفحات والإعلانات والمتابعة والمحتوى الاجتماعي، وتجهيز برومبتات المواد التدريبية والتمارين مع فصل المشارك عن المدرب، ودليل ويبينار تطبيقي كامل. تستخدم معلومات صاحب المشروع وصوته وهويته. المخرجات خطط ومسودات وبرومبتات؛ التنفيذ والإنتاج يحتاجان أدوات مستقلة متاحة للمستخدم، ولا توجد ضمانات نتائج أو موافقة نشر."
+            "description": "رحلة الخبير حزمة من 32 مهارة أعدّها مهدي رمضاني للمدربين والخبراء والمستشارين. تغطي تشخيص المشروع، وبناء العرض وسلم القيمة، وتخطيط الفانل ووصفات صفحاته، ورسالة الخبير وقصته، وكتابة الويبينار وشرائحه، والعضوية والتفعيل والتجديد، وتحسين فانل الفيديو البيعي، وجذب العملاء والشراكات، وتشخيص التحويل والمبيعات. تشمل كتابة الصفحات والإعلانات والمتابعة والمحتوى الاجتماعي، وتجهيز برومبتات المواد التدريبية والتمارين مع فصل المشارك عن المدرب، ودليل ويبينار تطبيقي كامل. تستخدم معلومات صاحب المشروع وصوته وهويته. المخرجات خطط ومسودات وبرومبتات؛ التنفيذ والإنتاج يحتاجان أدوات مستقلة متاحة للمستخدم، ولا توجد ضمانات نتائج أو موافقة نشر. تشمل أيضًا منهجية بناء حملات ميتا وتنويع الإعلانات وقياس أدائها."
           }
         }
       }
     }
   },
   "name": "gpt-beaba69e0ae5397d2e234c7bb5b12840",
-  "version": "0.9.0"
+  "version": "0.9.1"
 }

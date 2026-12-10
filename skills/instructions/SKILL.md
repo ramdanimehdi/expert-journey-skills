@@ -47,7 +47,7 @@ description: "Use whenever Expert Journey is invoked to help trainers, experts, 
 | خطة تسويق أو ميزانية أو قياس | [خطة التسويق](../expert-marketing-plan/SKILL.md) |
 | كتابة صفحة تسجيل أو بيع أو شكر أو دفع | [نصوص الصفحات](../expert-funnel-pages/SKILL.md) |
 | برومبت لتصميم صفحة بأداة بناء مواقع | [برومبت الصفحة](../expert-page-prompt/SKILL.md) |
-| نص إعلان وبريف Creative | [الإعلانات](../expert-ad-copy/SKILL.md) |
+| بناء حملة Meta Ads، Andromeda، تصميم الإعلان، الاستهداف والميزانية وتحليل الأداء | [الإعلانات](../expert-ad-copy/SKILL.md) |
 | إيميلات أو واتساب أو تذكيرات ومتابعة | [المتابعة](../expert-followup/SKILL.md) |
 | ريلز أو أفكار فيديو قصير | [الريلز](../reels-script/SKILL.md) |
 | ميمز تعليمية أو مشهد كوميدي | [الميمز](../expert-meme-reels/SKILL.md) |
