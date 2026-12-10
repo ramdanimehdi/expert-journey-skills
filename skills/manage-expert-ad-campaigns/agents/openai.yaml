@@ -1,0 +1,4 @@
+interface:
+  display_name: "مدير الحملات الإعلانية المتكامل"
+  short_description: "بحث المنافسين وبناء الحملات والإنتاج والأتمتة والتحسين"
+  default_prompt: "استخدم $manage-expert-ad-campaigns لتحليل صفحة هبوط عرضي والبحث عن المنافسين ثم بناء حملة Meta Ads متكاملة."

@@ -2,7 +2,7 @@
 
 ![رحلة الخبير](assets/gpt-icon.png)
 
-مجموعة من 32 مهارة أعدّها **مهدي رمضاني (Mehdi Ramdani)**، مؤسس Cash From Skill، للمدربين والخبراء والمستشارين. ترافق المدرب من تشخيص المشروع وبناء عرضه إلى تخطيط البيع وكتابة الويبينار والمحتوى وتجهيز المواد التدريبية، ثم قياس التحويل وتصميم الاستمرارية عند ملاءمتها.
+مجموعة من 33 مهارة أعدّها **مهدي رمضاني (Mehdi Ramdani)**، مؤسس Cash From Skill، للمدربين والخبراء والمستشارين. ترافق المدرب من تشخيص المشروع وبناء عرضه إلى تخطيط البيع وكتابة الويبينار والمحتوى وتجهيز المواد التدريبية، ثم قياس التحويل وتصميم الاستمرارية عند ملاءمتها.
 
 الحزمة متاحة للاستخدام دون رسم إضافي من الناشر، ولا تحتاج API key أو خادم MCP أو قاعدة بيانات أو اشتراك في خدمة خارجية. حساب أداة الذكاء الاصطناعي وميزاته وحدوده تبقى وفق شروط مزوّدها. لا تُرسل الحزمة أعمالك إلى مهدي أو إلى هذا المستودع.
 
@@ -26,7 +26,7 @@
 |---|---|
 | ChatGPT لسطح المكتب أو Codex مع دعم المهارات المستقلة | ثبّت مجلدات المهارات معًا، مع مراجعها وملفاتها المساعدة |
 | محادثة ChatGPT العادية على الويب | استخدم [برومبت البداية](WEB_CHAT_STARTER.md) وأرفق ملفات المهمة؛ هذه طريقة استخدام يدوي للمحتوى، وليست تثبيتًا تلقائيًا للمهارات |
-| متجر البلاجن | المصدر الحالي 0.9.1 مهيأ ببنية مهارات وبلاجن، ولم يُرسل للمراجعة. المسودة السابقة 0.7.2 اجتازت فحوص 17 مهارة وبقي قيد قبول المهارات فقط عند تحقق سابق في 16 أكتوبر 2026؛ هذا لا يثبت فحص الإصدار الجديد أو قبول نشره |
+| متجر البلاجن | المصدر الحالي 0.10.0 مهيأ ببنية مهارات وبلاجن، ولم يُرسل للمراجعة. المسودة السابقة 0.7.2 اجتازت فحوص 17 مهارة وبقي قيد قبول المهارات فقط عند تحقق سابق في 16 أكتوبر 2026؛ هذا لا يثبت فحص الإصدار الجديد أو قبول نشره |
 
 فتح رابط GitHub لا يثبت المهارات تلقائيًا داخل حساب ChatGPT. إتاحة المهارات ورفع الملفات تختلف حسب الحساب والواجهة.
 
@@ -38,7 +38,7 @@
 4. ابدأ بطلب: «استخدم مهارة instructions من رحلة الخبير لمساعدتي في مشروع تدريبي». ثم اذكر المطلوب ومعلوماتك المتاحة.
 5. إذا لم تظهر المهارات، أعد تشغيل جلسة Codex.
 
-يمكن أيضًا أن تطلب من `$skill-installer` تثبيت مجلدات المهارات الـ32 من رابط هذا المستودع معًا. اترك له فحص الروابط والتعارضات قبل التثبيت.
+يمكن أيضًا أن تطلب من `$skill-installer` تثبيت مجلدات المهارات الـ33 من رابط هذا المستودع معًا. اترك له فحص الروابط والتعارضات قبل التثبيت.
 
 لـChatGPT على سطح المكتب: افتح Skills واستخدم خيارات الإنشاء أو الاستيراد التي تعرضها نسختك. لا نفترض وجود زر استيراد واحد في جميع الحسابات. إذا تعذر الاستيراد، استخدم طريقة المحادثة اليدوية أدناه.
 
@@ -65,6 +65,7 @@
 | خطة التسويق والميزانية | [expert-marketing-plan](skills/expert-marketing-plan/SKILL.md) |
 | نصوص الصفحات | [expert-funnel-pages](skills/expert-funnel-pages/SKILL.md) |
 | برومبت تصميم الصفحة | [expert-page-prompt](skills/expert-page-prompt/SKILL.md) |
+| مدير الحملات المتكامل: بحث المنافسين، الصفحة، الإنتاج، CRM والتحسين | [manage-expert-ad-campaigns](skills/manage-expert-ad-campaigns/SKILL.md) |
 | بناء حملات Meta Ads وفق Andromeda وتصميم الإعلانات وتحليلها | [expert-ad-copy](skills/expert-ad-copy/SKILL.md) |
 | رسائل المتابعة | [expert-followup](skills/expert-followup/SKILL.md) |
 | سكريبتات الريلز | [reels-script](skills/reels-script/SKILL.md) |
@@ -98,6 +99,10 @@
 
 تستخدم الحزمة اسمك وهويتك ولهجتك، ولا تضيف توقيع مهدي أو روابط شراء إلى أعمالك. صياغة برومبت تصميم لا تعني أن ملفًا أو فيديو أُنتج بالفعل. إنتاج الملفات والصور يحتاج أداة مستقلة متاحة في بيئتك، ولا يفرض عليك استخدام خدمة مدفوعة.
 
+## ما أُضيف في الإصدار 0.10.0
+
+- مهارة مدير الحملات المتكامل: تبدأ من صفحة الهبوط وبحث السوق والإعلانات العامة، ثم تنسق استراتيجية Andromeda والإنتاج وCRM وأتمتة التعليقات والتتبع والإطلاق والتحسين. تعمل بالأدوات المستقلة المتاحة والمصرح بها؛ لا تضم اتصالاً خارجياً أو بيانات مشروع خاصة. تحفظ السجلات في مساحة المستخدم الخاصة فقط. العدد 33 مهارة.
+
 ## ما أُضيف في الإصدار 0.9.1
 
 - تطوير مهارة الإعلانات القائمة إلى منهجية Andromeda V5.1 عامة: بناء الحملات مستوى بمستوى، وصفات لجميع أنواع الفانل، مكتبة المفاهيم، التتبع والاختبار والربحية. لا تتضمن بيانات مشاريع خاصة أو اتصالًا بحساب إعلاني.
@@ -129,6 +134,6 @@
 
 ## English
 
-Expert Journey is a collection of 32 Arabic-first skills prepared by Mehdi Ramdani for trainers, experts, and consultants. It includes business planning, offers, funnels, marketing drafts, social content, and training-material design workflows. No MCP server, API key, or publisher subscription is required. Use the complete sibling skill set to preserve relative references. Standalone skill installation depends on the client; a GitHub link does not install a plugin in ordinary web chat. A manual chat starter is included. Publisher-authored references remain subject to their original rights; no blanket open-source license is granted.
+Expert Journey is a collection of 33 Arabic-first skills prepared by Mehdi Ramdani for trainers, experts, and consultants. It includes business planning, offers, funnels, marketing drafts, social content, and training-material design workflows. No MCP server, API key, or publisher subscription is required. Use the complete sibling skill set to preserve relative references. Standalone skill installation depends on the client; a GitHub link does not install a plugin in ordinary web chat. A manual chat starter is included. Publisher-authored references remain subject to their original rights; no blanket open-source license is granted.
 
 Official setup reference: [Build skills](https://learn.chatgpt.com/docs/build-skills).
