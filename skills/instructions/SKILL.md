@@ -50,7 +50,7 @@ description: "Use whenever Expert Journey is invoked to help trainers, experts, 
 | إدارة حملة كاملة من رابط صفحة هبوط، بحث المنافسين ومكتبة الإعلانات، الإنتاج والأتمتة والتنسيق | [مدير الحملات](../manage-expert-ad-campaigns/SKILL.md) |
 | بناء حملة Meta Ads، Andromeda، تصميم الإعلان، الاستهداف والميزانية وتحليل الأداء | [الإعلانات](../expert-ad-copy/SKILL.md) |
 | إيميلات أو واتساب أو تذكيرات ومتابعة | [المتابعة](../expert-followup/SKILL.md) |
-| ريلز أو أفكار فيديو قصير | [الريلز](../reels-script/SKILL.md) |
+| ريلز أو أفكار فيديو قصير | [reels-script](../reels-script/SKILL.md) |
 | ميمز تعليمية أو مشهد كوميدي | [الميمز](../expert-meme-reels/SKILL.md) |
 | نص للقراءة أمام الكاميرا | [التيليبرومبتر](../expert-teleprompter/SKILL.md) |
 | كاروسيل متعدد الشرائح | [الكاروسيل](../expert-carousel/SKILL.md) |
@@ -87,7 +87,7 @@ description: "Use whenever Expert Journey is invoked to help trainers, experts, 
 | الهدف | الترتيب المنطقي | شرط الانتقال والمعطى الذي ينتقل |
 |---|---|---|
 | بناء مشروع من الصفر | [التشخيص](../expert-project-analysis/SKILL.md) ← [أصغر جمهور](../find-expert-smallest-audience/SKILL.md) عند غموض الجمهور ← [العرض](../expert-offer/SKILL.md) ← [اختيار الفانل](../expert-funnel-selection/SKILL.md) ← [جذب العملاء](../expert-lead-generation/SKILL.md) ← [نصوص الصفحات](../expert-funnel-pages/SKILL.md) ← [الإعلانات](../expert-ad-copy/SKILL.md) ← [المتابعة](../expert-followup/SKILL.md) ← [خطة التسويق](../expert-marketing-plan/SKILL.md) | لا فانل قبل عرض وسعر معتمدين، ولا صفحات قبل اختيار الفانل، ولا إعلان قبل صفحة أو وجهة واضحة. ينتقل: الجمهور ومشكلته، العرض والسعر، الفانل المختار |
-| محتوى قصير | الفكرة من [خطة التسويق](../expert-marketing-plan/SKILL.md) أو البطاقة ← [الريلز](../reels-script/SKILL.md) ← [التيليبرومبتر](../expert-teleprompter/SKILL.md) | ريل واحد كل مرة. يُكتب المنطوق بلهجة صاحب المشروع من البطاقة، وتبقى شاشة الريل بالفصحى المبسطة. التيليبرومبتر يحوّل السكريبت المعتمد إلى جمل كاملة متتابعة |
+| محتوى قصير | الفكرة من [خطة التسويق](../expert-marketing-plan/SKILL.md) أو البطاقة ← [reels-script](../reels-script/SKILL.md) ← [التيليبرومبتر](../expert-teleprompter/SKILL.md) | مهارة الريلز الوحيدة هي `reels-script`؛ تحدد وظيفة المحتوى (DISCOVER/TRUST/AUTHORITY/OFFER) وتفحص الهوك والجسر قبل التسليم. ريل واحد كل مرة. يُكتب المنطوق بلهجة صاحب المشروع من البطاقة، وتبقى شاشة الريل بالفصحى المبسطة. التيليبرومبتر يحوّل السكريبت المعتمد إلى جمل كاملة متتابعة |
 | محتوى بصري ثابت | [الكاروسيل](../expert-carousel/SKILL.md) أو [الصورة الواحدة](../expert-single-post/SKILL.md) | يُحدَّد الهدف والجمهور أولًا، ثم الفكرة، ثم النص. لا تُنتج صور دون أداة مستقلة |
 | ويبينار | [رسالة الخبير](../build-expert-message-webinar/SKILL.md) ← [الويبينار المثالي](../craft-perfect-webinar/SKILL.md) ← [نصوص الصفحات](../expert-funnel-pages/SKILL.md) ← [المتابعة](../expert-followup/SKILL.md) | لا سكريبت قبل الفكرة المحورية والقصة والعرض. ينتقل: الوعد والعرض والسعر والتوقيت الحقيقي |
 | أول عملاء مدفوعين دون قائمة كبيرة | [العرض العالي أولًا](../launch-high-ticket-offer-first/SKILL.md) ← [العرض المتكامل](../grand-slam-offer/SKILL.md) ← [تخطيط الفانل](../plan-expert-sales-funnels/SKILL.md) | لا يناسب من يملك قائمة دافئة، فيبقى سلم القيمة التصاعدي الأصل. ينتقل: الجمهور الأقرب للشراء، العرض القوي، السعر |
