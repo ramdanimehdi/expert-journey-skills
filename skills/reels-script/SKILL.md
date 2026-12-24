@@ -50,7 +50,7 @@ description: "كتابة وتحسين سكريبتات ريلز المدربين
 - [مسارات المحتوى والبيع](references/routes.md)
 - [التقييم وقياس النتائج](references/evaluation.md)
 - [تسليم المونتاج](references/handoff.md)
-- [زوايا السرد والتحرير](references/editorial.md)
+- [زوايا السرد والتحرير وفحوص الهوك ومستويات التعلّق](references/editorial.md)
 - [بنك الخطافات البصرية](references/visual-hooks.md)
 - [أنماط سكريبت المونتاج](references/montage-script-styles.md)
 - [أدوات الكتابة والهوكات](references/writing-playbook.md) — للإلهام والتنفيذ، لا تتجاوز القواعد الموحّدة.
