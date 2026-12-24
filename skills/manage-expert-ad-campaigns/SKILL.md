@@ -29,6 +29,7 @@ description: "Research competitors and landing pages, orchestrate end-to-end Met
 ## المراجع التنفيذية
 - [البحث وتحليل الصفحة والمنافسين](references/research.md): إلزامي لعرض جديد أو طلب بحث.
 - [التنسيق والتنفيذ عبر الأدوات](references/execution.md): بنية الحملة، الأصول، CRM والتعليقات، التتبع، الإطلاق.
+- [وضع الوكيل](references/agent-mode.md): تحديث المعرفة من مصادر ميتا الرسمية، الاستشارة، اختيار أفضل طريقة إنشاء (الخادم الرسمي ثم المتصفح بإذن)، التنفيذ والتحقق. كل خطة تحوي سطر «طريقة الإنشاء».
 - [إدارة المعرفة والاختبارات والتسليم](references/workspace.md): قوالب خاصة بالحملة وسجل التعلم.
 - [سكيل الإعلانات](../expert-ad-copy/SKILL.md) ومراجعه: السلطة الفنية للهيكل والإبداع والقياس. تحقق من المصادر الرسمية الحالية ولا تخلط Andromeda مع Advantage+.
 - [العرض](../expert-offer/SKILL.md)، [الفانل](../expert-funnel-selection/SKILL.md)، [تخطيط الفانل](../plan-expert-sales-funnels/SKILL.md)، [الصفحات](../expert-funnel-pages/SKILL.md) لتشخيص المسار.
